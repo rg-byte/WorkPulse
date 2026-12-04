@@ -17,6 +17,7 @@ app.use("/api/departments", departmentRoutes);
 app.use("/api/employees", employeeRoutes);
 app.use("/api/reports", reportRoutes);
 
+app.get("/api/health", (req, res) => res.status(200).json({ status: "ok" }));
 app.use((req, res) => res.status(404).json({ message: "Route not found" }));
 
 export default app;
