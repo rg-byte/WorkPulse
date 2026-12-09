@@ -60,11 +60,11 @@ It is built around a clean REST API, server-side pagination and MongoDB aggregat
 
 | Dashboard | Employees |
 |:---:|:---:|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Employees](docs/screenshots/employees.png) |
+| ![Dashboard](dashboard.png) | ![Employees](employees.png) |
 
 | Add / Edit Employee | Departments |
 |:---:|:---:|
-| ![Employee form](docs/screenshots/employee-form.png) | ![Departments](docs/screenshots/departments.png) |
+| ![Employee form](employee-form.png) | ![Departments](departments.png) |
 
 ---
 
